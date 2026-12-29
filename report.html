@@ -19,7 +19,7 @@
 // Each form: its address and the field for the version and the phone. Made by tools/report/forms.gs of the app.
 const FORMS = {/*FORMS*/};
 const said = new URLSearchParams(location.hash.slice(1)), codes = navigator.languages.map(l => l.toLowerCase().split('-')[0]);
-const lang = FORMS[said.get('l')] ? said.get('l') : codes.find((l, i) => FORMS[l] && (l !== 'ca' || i === 0)) || 'en';
+const lang = Object.hasOwn(FORMS, said.get('l') || '') ? said.get('l') : codes.find((l, i) => FORMS[l] && (l !== 'ca' || i === 0)) || 'en';
 if (FORMS[lang]) {
   const [address, field] = FORMS[lang], info = (said.get('i') || '').slice(0, 200), url = new URL(address);
   if (info) { url.searchParams.set('usp', 'pp_url'); url.searchParams.set(field, info); }
