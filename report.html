@@ -17,7 +17,14 @@
 <script>
 // Leads to the form in the reader's language. The app adds #l=(language)&i=(version, phone, system); the support page adds nothing.
 // Each form: its address and the field for the version and the phone. Made by tools/report/forms.gs of the app.
-const FORMS = {/*FORMS*/};
+const FORMS = {
+  en: ['https://docs.google.com/forms/d/e/1FAIpQLScV2W1gaIrGI7bowtQ9yuRSlM6umSkKJKvF4cVQrkUqkdh3wQ/viewform', 'entry.763312460'],
+  es: ['https://docs.google.com/forms/d/e/1FAIpQLSeQREpaJOy6xk5u_oYzHy2ww6fMS7V7K2AjwHyT2LR7Euzo-w/viewform', 'entry.1752178606'],
+  de: ['https://docs.google.com/forms/d/e/1FAIpQLSe5qUu3rdrKNSPJKWGEH4WhJSpqZ5luP_0mc2AqbPokyYS-Bw/viewform', 'entry.986366573'],
+  it: ['https://docs.google.com/forms/d/e/1FAIpQLScnTSRwNTNiK87p6wBU8oLGRoLDT-djV6vy33Qw4BgnzlxNzg/viewform', 'entry.1107100843'],
+  fr: ['https://docs.google.com/forms/d/e/1FAIpQLScYdgbdFwPpySP4wW1if-XMUmfd86-ImJxhQ_2xVpt3_sRDjQ/viewform', 'entry.1349206032'],
+  ca: ['https://docs.google.com/forms/d/e/1FAIpQLScTnoZsWOFUxhb20SJapgjMxrq-KBPlZqxkLU3z6EkBLWEzKA/viewform', 'entry.1271381779'],
+};
 const said = new URLSearchParams(location.hash.slice(1)), codes = navigator.languages.map(l => l.toLowerCase().split('-')[0]);
 const lang = Object.hasOwn(FORMS, said.get('l') || '') ? said.get('l') : codes.find((l, i) => FORMS[l] && (l !== 'ca' || i === 0)) || 'en';
 if (FORMS[lang]) {
