@@ -29,6 +29,7 @@ const said = new URLSearchParams(location.hash.slice(1)), codes = navigator.lang
 const lang = Object.hasOwn(FORMS, said.get('l') || '') ? said.get('l') : codes.find((l, i) => FORMS[l] && (l !== 'ca' || i === 0)) || 'en';
 if (FORMS[lang]) {
   const [address, field] = FORMS[lang], info = (said.get('i') || '').slice(0, 200), url = new URL(address);
+  url.searchParams.set('hl', lang); // for Google's own words; an account's language can still win
   if (info) { url.searchParams.set('usp', 'pp_url'); url.searchParams.set(field, info); }
   document.getElementById('go').href = url;
   location.replace(url);
