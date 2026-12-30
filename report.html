@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Report a problem with Open Book Chess</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><div><p><img src="icon.png" alt="">Open Book Chess</p><h1>Report a problem</h1></div></header>
+<main>
+<p class="lead"><a id="go" href="mailto:rogerbeltran.apps@gmail.com">Open the form</a></p>
+<p>If the form doesn't open, write to <a href="mailto:rogerbeltran.apps@gmail.com">rogerbeltran.apps@gmail.com</a>.</p>
+</main>
+<script>
+// Leads to the form in the reader's language. The app adds #l=(language)&i=(version, phone, system); the support page adds nothing.
+// Each form: its address and the field for the version and the phone. Made by tools/report/forms.gs of the app.
+const FORMS = {
+  en: ['https://docs.google.com/forms/d/e/1FAIpQLScV2W1gaIrGI7bowtQ9yuRSlM6umSkKJKvF4cVQrkUqkdh3wQ/viewform', 'entry.763312460'],
+  es: ['https://docs.google.com/forms/d/e/1FAIpQLSeQREpaJOy6xk5u_oYzHy2ww6fMS7V7K2AjwHyT2LR7Euzo-w/viewform', 'entry.1752178606'],
+  de: ['https://docs.google.com/forms/d/e/1FAIpQLSe5qUu3rdrKNSPJKWGEH4WhJSpqZ5luP_0mc2AqbPokyYS-Bw/viewform', 'entry.986366573'],
+  it: ['https://docs.google.com/forms/d/e/1FAIpQLScnTSRwNTNiK87p6wBU8oLGRoLDT-djV6vy33Qw4BgnzlxNzg/viewform', 'entry.1107100843'],
+  fr: ['https://docs.google.com/forms/d/e/1FAIpQLScYdgbdFwPpySP4wW1if-XMUmfd86-ImJxhQ_2xVpt3_sRDjQ/viewform', 'entry.1349206032'],
+  ca: ['https://docs.google.com/forms/d/e/1FAIpQLScTnoZsWOFUxhb20SJapgjMxrq-KBPlZqxkLU3z6EkBLWEzKA/viewform', 'entry.1271381779'],
+};
+const said = new URLSearchParams(location.hash.slice(1)), codes = navigator.languages.map(l => l.toLowerCase().split('-')[0]);
+const lang = Object.hasOwn(FORMS, said.get('l') || '') ? said.get('l') : codes.find((l, i) => FORMS[l] && (l !== 'ca' || i === 0)) || 'en';
+if (FORMS[lang]) {
+  const [address, field] = FORMS[lang], info = (said.get('i') || '').slice(0, 200), url = new URL(address);
+  url.searchParams.set('hl', lang); // for Google's own words; an account's language can still win
+  if (info) { url.searchParams.set('usp', 'pp_url'); url.searchParams.set(field, info); }
+  document.getElementById('go').href = url;
+  location.replace(url);
+}
+</script>
+<footer><a href="index.html">Support</a><a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Open Book Chess · Prueba la app en Android</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Open Book Chess · Prueba la app en Android">
+<meta property="og:description" content="Una app para leer libros de ajedrez. Buscamos personas que la prueben.">
+<meta property="og:image" content="https://rogerbeltranps-lab.github.io/open-book-chess/icon.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+<style>ol{list-style:none;margin:28px 0;padding:0;counter-reset:s}ol li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:4px 14px;margin-bottom:26px}ol li::before{content:counter(s);grid-row:1/5;width:36px;height:36px;border-radius:50%;background:#17603f;color:#fff;display:grid;place-items:center;font-weight:600}ol b{font-size:20px;line-height:36px}ol span{color:var(--soft)}ol a{justify-self:start;margin-top:6px;padding:11px 20px;border-radius:12px;background:#17603f;color:#fff;font-weight:600;text-decoration:none}.done{margin:10px 0 0;padding:10px 14px;border-left:3px solid var(--link);background:light-dark(#eef5f0,#1a2a21);font-size:16px}</style>
+</head>
+<body>
+<header><div><p><img src="icon.png" alt="">Open Book Chess</p><h1 data-t="title"></h1></div></header>
+<main>
+<p class="lead" data-t="lead"></p>
+<p data-t="need"></p>
+<ol>
+<li><b data-t="s1"></b><span data-t="s1b"></span><a data-t="b1" target="_blank" href="https://groups.google.com/g/open-book-chess-testers/about"></a><p class="done" data-t="s1c"></p></li>
+<li><b data-t="s2"></b><span data-t="s2b"></span><a data-t="b2" target="_blank" href="https://play.google.com/apps/testing/com.rogerbeltran.chessbookreader"></a></li>
+<li><b data-t="s3"></b><span data-t="s3b"></span></li>
+</ol>
+<p data-t="fail"></p>
+<p data-t="mail"></p>
+</main>
+<footer><a href="privacy.html" data-t="privacy"></a><span>Roger Beltran</span></footer>
+<script>
+const T = {
+  en: { title: 'Try the app on Android', lead: 'Open Book Chess is for reading chess books: tap a move and see it on the board. Before Google lets the app go public, at least 12 people have to test it.', need: 'You need an Android phone and a Google account. It is free, and you don’t need to know how to play chess.',
+    s1: 'Join the group', s1b: 'Use the same Google account as in Google Play on your phone. Tap “Join group”.', b1: 'Open the group', s1c: 'Don’t see the “Join group” button? If you’re signed in to Google, you’re already in. There is nothing to read or write in the group: come back here and go to step 2.', s2: 'Accept the test and install the app', s2b: 'Tap “Become a tester”, then follow the link to Google Play.', b2: 'Open the test',
+    s3: 'Keep the app for at least 14 days', s3b: 'Open it now and then, read a page and tap a few moves. Please don’t leave the test before the 14 days are over.', fail: 'If the test page says that the app isn’t available, wait a few minutes and check that you joined the group with the same account.', mail: 'Did something go wrong, or do you have an idea? Write to ', privacy: 'Privacy policy' },
+  ca: { title: 'Prova l’app a Android', lead: 'Open Book Chess és una app per llegir llibres d’escacs: toques una jugada i la veus al tauler. Abans de publicar-la per a tothom, Google demana que almenys 12 persones la provin.', need: 'Necessites un mòbil Android i un compte de Google. És gratuïta i no cal saber jugar a escacs.',
+    s1: 'Apunta’t al grup', s1b: 'Fes servir el mateix compte de Google que tens a Google Play al mòbil. Toca «Uneix-me al grup».', b1: 'Obre el grup', s1c: 'No veus el botó «Uneix-me al grup»? Si has iniciat la sessió a Google, és que ja hi ets. Al grup no hi has de llegir ni escriure res: torna aquí i ves al pas 2.', s2: 'Accepta la prova i instal·la l’app', s2b: 'Toca el botó per fer-te provador i després segueix l’enllaç a Google Play.', b2: 'Obre la prova',
+    s3: 'No esborris l’app durant almenys 14 dies', s3b: 'Obre-la de tant en tant, llegeix una pàgina i toca unes quantes jugades. Sobretot, no surtis de la prova abans que passin els 14 dies.', fail: 'Si la pàgina de la prova diu que l’app no està disponible, espera uns minuts i comprova que t’has apuntat al grup amb el mateix compte.', mail: 'Ha fallat alguna cosa o tens una idea? Escriu a ', privacy: 'Política de privadesa' },
+  es: { title: 'Prueba la app en Android', lead: 'Open Book Chess es una app para leer libros de ajedrez: tocas una jugada y la ves en el tablero. Antes de publicarla para todo el mundo, Google pide que al menos 12 personas la prueben.', need: 'Necesitas un móvil Android y una cuenta de Google. Es gratis y no hace falta saber jugar al ajedrez.',
+    s1: 'Únete al grupo', s1b: 'Usa la misma cuenta de Google que tienes en Google Play en el móvil. Toca «Unirme al grupo».', b1: 'Abrir el grupo', s1c: '¿No ves el botón «Unirme al grupo»? Si has iniciado sesión en Google, es que ya estás dentro. En el grupo no tienes que leer ni escribir nada: vuelve aquí y ve al paso 2.', s2: 'Acepta la prueba e instala la app', s2b: 'Toca el botón para hacerte tester y después sigue el enlace a Google Play.', b2: 'Abrir la prueba',
+    s3: 'No borres la app durante al menos 14 días', s3b: 'Ábrela de vez en cuando, lee una página y toca unas cuantas jugadas. Sobre todo, no salgas de la prueba antes de que pasen los 14 días.', fail: 'Si la página de la prueba dice que la app no está disponible, espera unos minutos y comprueba que te has unido al grupo con la misma cuenta.', mail: '¿Ha fallado algo o tienes una idea? Escribe a ', privacy: 'Política de privacidad' },
+};
+// Spanish for everyone; test.html?l=en and ?l=ca give the other two.
+const said = new URLSearchParams(location.search).get('l') || '', lang = Object.hasOwn(T, said) ? said : 'es';
+document.documentElement.lang = lang; document.title = 'Open Book Chess · ' + T[lang].title;
+for (const e of document.querySelectorAll('[data-t]')) e.textContent = T[lang][e.dataset.t];
+const a = document.createElement('a'); a.href = 'mailto:rogerbeltran.apps@gmail.com'; a.textContent = 'rogerbeltran.apps@gmail.com'; document.querySelector('[data-t=mail]').append(a, '.');
+</script>
+</body>
+</html>
