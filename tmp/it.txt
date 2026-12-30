@@ -1,0 +1,45 @@
+TITLE: Open Book Chess
+SHORT: Leggi libri di scacchi, tocca le mosse e gioca la posizione contro Stockfish.
+
+Leggere un libro di scacchi di solito significa tenere accanto una scacchiera e riprodurre ogni posizione a mano. Open Book Chess mette la scacchiera accanto alla pagina. Tocca una mossa nel testo e la scacchiera mostra la posizione. Poi puoi continuare la partita contro Stockfish da quella posizione e mettere in pratica ciò che stai leggendo.
+
+METTI IN PRATICA CIÒ CHE LEGGI CONTRO STOCKFISH
+• Tocca Gioca accanto alla scacchiera e la partita continua dalla posizione del libro. Giochi contro Stockfish, uno dei motori scacchistici più forti al mondo.
+• Scegli uno dei tre livelli: facile, medio o forte.
+• Quando la partita è finita, tocca Analisi. Vedrai dove avevi una mossa migliore e, in molti casi, perché era migliore.
+• Torna al libro quando vuoi. Lo ritrovi alla stessa mossa.
+
+LEGGI E SEGUI LE PARTITE
+• Tocca una mossa per vederla sulla scacchiera, poi vai avanti e indietro, mossa per mossa.
+• Tocca un diagramma stampato per caricarne la posizione.
+• Prova le tue mosse sulla scacchiera, poi torna al libro.
+• Correggi un diagramma a mano se l’app ha riconosciuto male un pezzo.
+
+FATTA PER LEGGERE
+• I libri in PDF diventano pagine di testo che si adatta allo schermo, così puoi scegliere il carattere e la dimensione del testo.
+• Leggi in orizzontale con la scacchiera che occupa tutta l’altezza dello schermo, oppure in verticale con la scacchiera sotto il testo.
+• Scegli una pagina bianca, seppia o scura.
+• Aggiungi segnalibri. L’app ricorda a che punto sei in ogni libro.
+
+CONSOLIDA CIÒ CHE IMPARI
+• Seleziona un passaggio per salvarlo come nota, anche con la posizione attuale sulla scacchiera se vuoi, e aggiungi un commento personale.
+• Le tue note seguono l’indice del libro, così è più facile ricordarle.
+• Esporta tutte le note di un libro: inviale via email o tramite messaggio, oppure salvale come file di testo.
+• Ricorda ciò che hai imparato: se attivi le notifiche, riceverai ogni giorno un promemoria con una delle tue note, a un orario inaspettato. Ogni promemoria indica anche il capitolo da cui proviene la nota. Scegline fino a sette al giorno oppure disattiva i promemoria.
+
+CLASSICI GRATUITI INCLUSI
+Inizia subito in italiano con I fondamenti degli scacchi di José Raúl Capablanca e una selezione tratta da Il giuoco degli scacchi di Carlo Salvioli. Ci sono anche classici in inglese, spagnolo, tedesco e francese. Tutti sono in notazione algebrica moderna.
+
+AGGIUNGI I TUOI LIBRI
+Apri file EPUB e PDF sul tuo telefono. Ogni libro viene interpretato secondo la sua notazione, indipendentemente dalla lingua dell’app. Funzionano meglio i libri con testo digitale ben leggibile e notazione moderna (come Cf3 o Nf3).
+
+Hai cambiato telefono? Esporta tutta la tua libreria in un solo file, con note, segnalibri e posizioni di lettura, e importala sul nuovo dispositivo.
+
+Tieni presente:
+• I libri scansionati sono supportati solo in parte. Quando l’app non riconosce con certezza una posizione, la mossa rimane come testo non interattivo. Le pagine scansionate male vengono visualizzate come immagini.
+• La conversione di un PDF lungo può richiedere diversi minuti. Si fa una volta sola.
+• I libri con protezione anticopia, come quelli di Kindle o Google Play Libri, e i PDF protetti non si possono aprire.
+• La vecchia notazione descrittiva (come P-K4) non è supportata nei libri che aggiungi.
+
+PRIVACY
+L’app non prevede account, pubblicità né tracciamento. I tuoi libri e le tue note restano sul tuo dispositivo, a meno che tu non scelga di condividere le note o di esportare la libreria.
